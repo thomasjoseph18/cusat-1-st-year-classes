@@ -1,0 +1,83 @@
+
+RISHI RAJ K <rishirajrineesh@gmail.com>
+10:39 (0 minutes ago)
+to me
+
+Here is a complete step-by-step guide that you can share with your friends to install GitHub Desktop on Ubuntu Linux.
+
+How to Install GitHub Desktop on Ubuntu
+GitHub Desktop does not officially support Linux. However, we can install a community-maintained Linux version called GitHub Desktop by ShiftKey.
+
+Step 1: Update Ubuntu
+Open the terminal using Ctrl + Alt + T and execute:
+
+sudo apt update
+This updates the Ubuntu package information.
+
+Step 2: Install Flatpak
+Flatpak allows you to install and manage applications on Linux.
+
+sudo apt install flatpak -y
+Step 3: Add the Flathub Repository
+Flathub is a popular repository for distributing Linux applications.
+
+Execute:
+
+sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+Step 4: Install GitHub Desktop
+Now install GitHub Desktop using:
+
+flatpak install flathub io.github.shiftey.Desktop
+Type Y if prompted.
+Wait for the installation to complete.
+Step 5: Install Required Dependencies
+Some Ubuntu installations may be missing desktop integration utilities.
+
+Install them using:
+
+sudo apt install dbus-x11 xdg-utils -y
+Step 6: Launch GitHub Desktop
+Run the following command:
+
+flatpak run io.github.shiftey.Desktop --disable-gpu
+Why --disable-gpu?
+
+Some systems, particularly those with NVIDIA graphics drivers, may experience GPU rendering compatibility issues.
+
+This option disables hardware GPU acceleration for GitHub Desktop and can help it launch successfully.
+
+Step 7: Open GitHub Desktop
+After installation, you can also search for GitHub Desktop in your Ubuntu Applications menu.
+
+You don't need to execute the terminal command every time.
+
+All Commands in One Place
+If you want to copy all the commands together, use this:
+
+# Update Ubuntu
+sudo apt update
+
+# Install Flatpak
+sudo apt install flatpak -y
+
+# Add Flathub repository
+sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+
+# Install GitHub Desktop
+flatpak install flathub io.github.shiftey.Desktop
+
+# Install required dependencies
+sudo apt install dbus-x11 xdg-utils -y
+
+# Launch GitHub Desktop
+flatpak run io.github.shiftey.Desktop --disable-gpu
+Useful Links
+GitHub Desktop Linux (ShiftKey): https://github.com/shiftkey/desktop
+Flathub: https://flathub.org/
+Flatpak: https://flatpak.org/
+Note: This is an unofficial community-maintained version of GitHub Desktop, not an official GitHub Linux release. The GPU-disable option may not be necessary on every computer.
+
+
+
+That's it! 🎉 You have successfully installed GitHub Desktop on Ubuntu Linux.
+
